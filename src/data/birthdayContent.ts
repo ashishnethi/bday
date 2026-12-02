@@ -187,7 +187,7 @@ export type Gift = {
 
 export const giftsCopy = {
   title: 'The two cutest gifts.',
-  text: 'They stayed with me. Not because they are grand, but because they came from you.',
+  text: 'These cuties will stay beside me, always.',
   close: 'Close this gift',
   openHint: 'Open',
 }
